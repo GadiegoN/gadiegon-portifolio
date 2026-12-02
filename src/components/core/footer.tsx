@@ -38,26 +38,17 @@ export function Footer() {
           <a href="#sobre" className="transition hover:text-foreground">
             {tHeader("nav_about")}
           </a>
-          <a href="#experiencia" className="transition hover:text-foreground">
-            {tHeader("nav_experience")}
+          <a href="#servicos" className="transition hover:text-foreground">
+            {tHeader("nav_services")}
           </a>
           <a href="#projetos" className="transition hover:text-foreground">
             {tHeader("nav_projects")}
-          </a>
-          <a href="#competencias" className="transition hover:text-foreground">
-            {tHeader("nav_skills")}
-          </a>
-          <a href="#formacao" className="transition hover:text-foreground">
-            {tHeader("nav_education")}
           </a>
           <a href="/blog" className="transition hover:text-foreground">
             {tHeader("nav_blog")}
           </a>
           <a href="#contato" className="transition hover:text-foreground">
             {tHeader("nav_contact")}
-          </a>
-          <a href="/curriculum/curriculo_gjn.pdf" download className="text-primary hover:underline">
-            {tFooter("download_pdf")}
           </a>
         </div>
 

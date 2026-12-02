@@ -1,38 +1,35 @@
 {
   "Header": {
     "nav_about": "Sobre",
-    "nav_experience": "Experiência",
+    "nav_services": "Serviços",
     "nav_projects": "Projetos",
-    "nav_skills": "Competências",
-    "nav_education": "Formação",
     "nav_blog": "Blog",
     "nav_contact": "Contato",
-    "download_cv": "Currículo (PDF)"
+    "request_quote": "Solicitar orçamento"
   },
   "Hero": {
     "location": "Conquista – MG",
-    "availability": "Disponível para novas oportunidades",
     "fullName": "Gadiego de Jesus Nogueira",
-    "headline": "Tecnologia, Sistemas, Processos & Operações",
-    "description": "Trajetória multidisciplinar unindo desenvolvimento de software (Front-End & Mobile), análise de sistemas e vivência prática em processos operacionais, controle documental e gestão de compras públicas.",
-    "cta_experience": "Ver experiência",
-    "cta_contact": "Entrar em contato",
+    "headline": "Desenvolvimento de sites",
+    "description": "Crio sites personalizados para empresas, profissionais e projetos que precisam de uma presença clara na internet.",
+    "cta_experience": "Ver projetos",
+    "cta_contact": "Solicitar orçamento",
     "link_linkedin": "LinkedIn",
     "link_github": "GitHub",
     "link_download_cv": "Baixar CV (PDF)"
   },
   "About": {
-    "tag": "Apresentação",
-    "title": "Sobre minha trajetória",
-    "description": "Possuo formação em Sistemas de Informação e uma trajetória que combina desenvolvimento de software (Front-End e Mobile), suporte técnico e gestão operacional. Essa vivência integrada me permite compreender tanto a lógica técnica de sistemas quanto as exigências práticas de processos, documentação e rotinas do dia a dia.",
-    "card1_title": "Desenvolvimento de Aplicações",
-    "card1_desc": "Experiência prática na criação e evolução de interfaces Front-End e Mobile, com atenção à estabilidade, usabilidade e integração de dados.",
-    "card2_title": "Processos & Operações",
-    "card2_desc": "Atuação na supervisão de compras, acompanhamento de contratos, rotinas administrativas e relacionamento com fornecedores no setor público.",
-    "card3_title": "Análise & Suporte a Sistemas",
-    "card3_desc": "Atendimento a demandas de usuários, identificação de causas-raiz, resolução de problemas e manutenção contínua de plataformas.",
-    "card4_title": "Perfil Multidisciplinar",
-    "card4_desc": "Capacidade de transitar com facilidade entre regras de negócio operacionais e a implementação técnica de soluções digitais."
+    "tag": "Sobre o desenvolvedor",
+    "title": "Gadiego Nogueira",
+    "description": "Sou desenvolvedor com formação em Sistemas de Informação e experiência em desenvolvimento front-end, mobile e sistemas web. Trabalho com implementação direta, organização técnica e comunicação objetiva durante o projeto.",
+    "card1_title": "Interfaces web",
+    "card1_desc": "Desenvolvimento de páginas e aplicações responsivas com foco em clareza e usabilidade.",
+    "card2_title": "Sites e landing pages",
+    "card2_desc": "Estruturação de páginas para apresentar serviços, produtos, conteúdo ou projetos.",
+    "card3_title": "Aplicações mobile",
+    "card3_desc": "Experiência prática com aplicativos e integração de dados em projetos web e mobile.",
+    "card4_title": "Integrações",
+    "card4_desc": "Implementação de funcionalidades e integração com APIs e serviços externos."
   },
   "Experience": {
     "tag": "Trajetória",
@@ -132,18 +129,6 @@
     "github_section_desc": "Projetos sincronizados automaticamente através da API do GitHub com a tag de portfólio.",
     "github_code_btn": "Código",
     "github_demo_btn": "Live Demo",
-    "showup": {
-      "title": "ShowUp — App de Gestão & Agendamentos",
-      "summary": "Aplicativo móvel focado no atendimento diário de profissionais autônomos, unindo agendamento com horários vagos, gestão de clientes e controle financeiro básico.",
-      "problem": "Necessidade de gerenciar atendimentos e clientes na rua sem depender de conexão contínua com a internet.",
-      "participation": "Desenvolvimento da aplicação mobile com arquitetura offline-first, banco de dados local em SQLite e sincronização com Supabase.",
-      "features": [
-        "Operação 100% offline com persistência local em SQLite",
-        "Sincronização bidirecional com Supabase",
-        "Agenda dinâmica baseada em disponibilidade e horários vagos",
-        "Controle de clientes e histórico financeiro por atendimento"
-      ]
-    },
     "snackfy": {
       "title": "Snackfy",
       "category": "Aplicação Web",
@@ -240,8 +225,8 @@
   },
   "Contact": {
     "tag": "Comunicação",
-    "title": "Entre em Contato",
-    "description": "Estou à disposição para oportunidades profissionais, novas vagas ou projetos. Envie uma mensagem direta abaixo ou fale comigo pelos canais oficiais.",
+    "title": "Solicite um orçamento",
+    "description": "Envie as informações básicas do site que você precisa desenvolver ou fale diretamente comigo pelo WhatsApp.",
     "location": "Conquista – MG | Atuação Presencial ou Remota",
     "action_linkedin": "Acessar perfil",
     "action_github": "Ver repositórios",
@@ -251,6 +236,15 @@
     "form_name_placeholder": "Como posso te chamar?",
     "form_email_label": "Seu E-mail ou Telefone",
     "form_email_placeholder": "seuemail@empresa.com ou (00) 00000-0000",
+    "form_project_type_label": "Tipo de site desejado",
+    "form_project_type_placeholder": "Selecione uma opção",
+    "project_type_institutional": "Site institucional",
+    "project_type_landing": "Landing page",
+    "project_type_portfolio": "Portfólio profissional",
+    "project_type_store": "Loja virtual ou catálogo",
+    "project_type_blog": "Blog ou portal",
+    "project_type_platform": "Plataforma ou sistema web",
+    "project_type_other": "Outro projeto",
     "form_message_label": "Mensagem",
     "form_message_placeholder": "Conte um pouco sobre a oportunidade ou projeto...",
     "form_submit_btn": "Enviar Mensagem",
@@ -264,7 +258,7 @@
   },
   "Footer": {
     "fullName": "Gadiego de Jesus Nogueira",
-    "description": "Currículo profissional e portfólio digital. Tecnologia, sistemas, processos operacionais e compras.",
+    "description": "Desenvolvimento de sites e projetos web personalizados.",
     "download_pdf": "Baixar PDF",
     "copyright": "© {year} Gadiego Nogueira. Conquista – MG."
   }

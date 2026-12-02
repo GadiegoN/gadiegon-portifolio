@@ -1,38 +1,35 @@
 {
   "Header": {
     "nav_about": "About",
-    "nav_experience": "Experience",
+    "nav_services": "Services",
     "nav_projects": "Projects",
-    "nav_skills": "Skills",
-    "nav_education": "Education",
     "nav_blog": "Blog",
     "nav_contact": "Contact",
-    "download_cv": "Resume (PDF)"
+    "request_quote": "Request a quote"
   },
   "Hero": {
     "location": "Conquista – MG, Brazil",
-    "availability": "Available for new opportunities",
     "fullName": "Gadiego de Jesus Nogueira",
-    "headline": "Technology, Systems, Processes & Operations",
-    "description": "Multidisciplinary background combining software engineering (Front-End & Mobile), systems analysis, and hands-on experience in operational processes, document control, and public procurement.",
-    "cta_experience": "View experience",
-    "cta_contact": "Get in touch",
+    "headline": "Website development",
+    "description": "I build custom websites for businesses, professionals and projects that need a clear presence on the web.",
+    "cta_experience": "View projects",
+    "cta_contact": "Request a quote",
     "link_linkedin": "LinkedIn",
     "link_github": "GitHub",
     "link_download_cv": "Download CV (PDF)"
   },
   "About": {
-    "tag": "Overview",
-    "title": "About my career",
-    "description": "I hold a Bachelor's degree in Information Systems and have built a multidisciplinary career combining software development (Front-End and Mobile), technical support, and operational management. This integrated background allows me to understand both the technical architecture of systems and the daily realities of administrative workflows, documentation, and compliance.",
-    "card1_title": "Software Development",
-    "card1_desc": "Hands-on experience developing and maintaining stable Front-End and Mobile interfaces, with a strong focus on usability, reliability, and data integration.",
-    "card2_title": "Processes & Operations",
-    "card2_desc": "Supervision of healthcare procurement, public contract monitoring, administrative workflows, and vendor relationship management in the public sector.",
-    "card3_title": "Systems Analysis & Support",
-    "card3_desc": "User support, issue diagnosis, root-cause investigation, and continuous maintenance of critical corporate platforms.",
-    "card4_title": "Multidisciplinary Profile",
-    "card4_desc": "Proven ability to bridge operational business rules and the technical execution of digital solutions seamlessly."
+    "tag": "About the developer",
+    "title": "Gadiego Nogueira",
+    "description": "I am a developer with a degree in Information Systems and experience in front-end, mobile and web systems development. I work with direct implementation, technical organization and clear communication throughout the project.",
+    "card1_title": "Web interfaces",
+    "card1_desc": "Development of responsive pages and applications with a focus on clarity and usability.",
+    "card2_title": "Websites and landing pages",
+    "card2_desc": "Page structure for presenting services, products, content or projects.",
+    "card3_title": "Mobile applications",
+    "card3_desc": "Practical experience with mobile applications and data integration.",
+    "card4_title": "Integrations",
+    "card4_desc": "Implementation of features and integrations with APIs and external services."
   },
   "Experience": {
     "tag": "Career",
@@ -131,19 +128,7 @@
     "github_section_title": "Other Projects & Repositories",
     "github_section_desc": "Repositories automatically synchronized via the GitHub API matching portfolio tags.",
     "github_code_btn": "Code",
-    "github_demo_btn": "Live Demo",
-    "showup": {
-      "title": "ShowUp — Appointment & Client Management App",
-      "summary": "Mobile application engineered for service professionals, combining intelligent scheduling based on open slots, client management, and daily financial records.",
-      "problem": "Need to manage appointments and clients on the go without relying on a persistent internet connection.",
-      "participation": "Full mobile app engineering with offline-first architecture, local persistence in SQLite, and synchronization with Supabase.",
-      "features": [
-        "100% offline operation with local SQLite storage",
-        "Bidirectional sync with Supabase when online",
-        "Dynamic calendar based on availability and open time slots",
-        "Client directory and service financial tracking"
-      ]
-    }
+    "github_demo_btn": "Live Demo"
   },
   "Contributions": {
     "summary": "{count} contributions in the last year",
@@ -215,8 +200,8 @@
   },
   "Contact": {
     "tag": "Get in Touch",
-    "title": "Contact Me",
-    "description": "I am open to professional opportunities, new roles, or technical collaboration. Send a direct message below or reach out via official channels.",
+    "title": "Request a quote",
+    "description": "Send the basic details of the website you need or contact me directly on WhatsApp.",
     "location": "Conquista – MG, Brazil | Available for On-Site or Remote roles",
     "action_linkedin": "View profile",
     "action_github": "View repositories",
@@ -226,6 +211,15 @@
     "form_name_placeholder": "What's your name?",
     "form_email_label": "Your Email or Phone",
     "form_email_placeholder": "yourname@company.com or phone number",
+    "form_project_type_label": "Type of website",
+    "form_project_type_placeholder": "Select an option",
+    "project_type_institutional": "Institutional website",
+    "project_type_landing": "Landing page",
+    "project_type_portfolio": "Professional portfolio",
+    "project_type_store": "Online store or catalog",
+    "project_type_blog": "Blog or content portal",
+    "project_type_platform": "Web platform or system",
+    "project_type_other": "Other project",
     "form_message_label": "Message",
     "form_message_placeholder": "Tell me a little about the opportunity or project...",
     "form_submit_btn": "Send Message",
@@ -239,7 +233,7 @@
   },
   "Footer": {
     "fullName": "Gadiego de Jesus Nogueira",
-    "description": "Professional resume and digital portfolio. Technology, systems, operational workflows, and procurement.",
+    "description": "Custom website and web project development.",
     "download_pdf": "Download PDF",
     "copyright": "© {year} Gadiego Nogueira. Conquista – MG, Brazil."
   }

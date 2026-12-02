@@ -5,7 +5,6 @@ import {
   Linkedin,
   Github,
   MessageCircle,
-  FileDown,
   MapPin,
   Copy,
   Check,
@@ -24,6 +23,7 @@ export function ContactSection() {
   const [formData, setFormData] = useState({
     name: "",
     email: "",
+    projectType: "",
     message: "",
   });
 
@@ -44,29 +44,24 @@ export function ContactSection() {
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
-    if (!formData.name || !formData.email || !formData.message) {
+    if (!formData.name || !formData.email || !formData.projectType || !formData.message) {
       toast.error("Por favor, preencha todos os campos.");
       return;
     }
 
     setIsSubmitting(true);
     try {
-      const res = await fetch("/api/contact", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify(formData),
-      });
-
-      if (res.ok) {
-        toast.success(t("form_success_title"), {
-          description: t("form_success_desc"),
-        });
-        setFormData({ name: "", email: "", message: "" });
-      } else {
-        toast.error(t("form_error_title"), {
-          description: t("form_error_desc"),
-        });
-      }
+      const text = [
+        "Olá Gadiego! Quero solicitar um orçamento.",
+        `Nome: ${formData.name}`,
+        `Contato: ${formData.email}`,
+        `Tipo de site: ${formData.projectType}`,
+        `Projeto: ${formData.message}`,
+      ].join("\n");
+      const url = `https://wa.me/5534984081905?text=${encodeURIComponent(text)}`;
+      window.open(url, "_blank", "noopener,noreferrer");
+      setFormData({ name: "", email: "", projectType: "", message: "" });
+      toast.success(t("form_success_title"), { description: t("form_success_desc") });
     } catch {
       toast.error(t("form_error_title"), {
         description: t("form_error_desc"),
@@ -100,14 +95,6 @@ export function ContactSection() {
       icon: MessageCircle,
       actionLabel: t("action_whatsapp"),
       isExternal: true,
-    },
-    {
-      label: "Currículo Oficial (PDF)",
-      value: "curriculo_gadiego_nogueira.pdf",
-      href: "/curriculum/curriculo_gjn.pdf",
-      icon: FileDown,
-      actionLabel: t("action_cv"),
-      isDownload: true,
     },
   ];
 
@@ -200,6 +187,29 @@ export function ContactSection() {
 
               <div>
                 <label className="block text-xs font-medium text-foreground mb-1.5">
+                  {t("form_project_type_label")}
+                </label>
+                <select
+                  required
+                  value={formData.projectType}
+                  onChange={(e) =>
+                    setFormData({ ...formData, projectType: e.target.value })
+                  }
+                  className="w-full rounded-xl border border-border bg-background px-3.5 py-2.5 text-sm text-foreground focus:border-primary focus:outline-none focus:ring-1 focus:ring-primary transition"
+                >
+                  <option value="" disabled>{t("form_project_type_placeholder")}</option>
+                  <option value={t("project_type_institutional")}>{t("project_type_institutional")}</option>
+                  <option value={t("project_type_landing")}>{t("project_type_landing")}</option>
+                  <option value={t("project_type_portfolio")}>{t("project_type_portfolio")}</option>
+                  <option value={t("project_type_store")}>{t("project_type_store")}</option>
+                  <option value={t("project_type_blog")}>{t("project_type_blog")}</option>
+                  <option value={t("project_type_platform")}>{t("project_type_platform")}</option>
+                  <option value={t("project_type_other")}>{t("project_type_other")}</option>
+                </select>
+              </div>
+
+              <div>
+                <label className="block text-xs font-medium text-foreground mb-1.5">
                   {t("form_message_label")}
                 </label>
                 <textarea
@@ -244,11 +254,6 @@ export function ContactSection() {
                   href={item.href}
                   target={item.isExternal ? "_blank" : undefined}
                   rel={item.isExternal ? "noopener noreferrer" : undefined}
-                  download={
-                    item.isDownload
-                      ? "curriculo_gadiego_nogueira.pdf"
-                      : undefined
-                  }
                   className="group flex items-center justify-between rounded-2xl border border-border/80 bg-card p-4 shadow-xs transition hover:border-primary/50 hover:shadow-sm"
                 >
                   <div className="flex items-center gap-3">

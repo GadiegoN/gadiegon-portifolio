@@ -4,7 +4,7 @@ import { motion } from "framer-motion";
 import Image from "next/image";
 import { Button } from "@/components/ui/button";
 import { HeroBackground } from "./hero-background";
-import { Github, Linkedin, MapPin, ArrowRight, FileDown, MessageSquare } from "lucide-react";
+import { Github, Linkedin, MapPin, ArrowRight, MessageCircle } from "lucide-react";
 import { useTranslations } from "next-intl";
 
 export function Hero() {
@@ -35,7 +35,7 @@ export function Hero() {
             </div>
           </motion.div>
 
-          {/* Tag de Localização e Disponibilidade */}
+          {/* Localização */}
           <motion.div
             initial={{ opacity: 0, y: 15 }}
             animate={{ opacity: 1, y: 0 }}
@@ -45,10 +45,6 @@ export function Hero() {
             <span className="inline-flex items-center gap-1.5 rounded-full border border-border/70 bg-muted/60 px-3.5 py-1 text-xs font-medium text-muted-foreground">
               <MapPin size={13} className="text-primary" />
               {t("location")}
-            </span>
-            <span className="inline-flex items-center gap-1.5 rounded-full border border-emerald-500/20 bg-emerald-500/10 px-3.5 py-1 text-xs font-medium text-emerald-600 dark:text-emerald-400">
-              <span className="h-2 w-2 rounded-full bg-emerald-500 animate-pulse" />
-              {t("availability")}
             </span>
           </motion.div>
 
@@ -62,7 +58,7 @@ export function Hero() {
             {t("fullName")}
           </motion.h2>
 
-          {/* Headline Profissional */}
+          {/* Headline */}
           <motion.h1
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
@@ -90,21 +86,22 @@ export function Hero() {
             className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row"
           >
             <Button asChild size="lg" className="w-full sm:w-auto gap-2 shadow-sm font-semibold">
-              <a href="#experiencia">
-                {t("cta_experience")}
+              <a href="https://wa.me/5534984081905?text=Ol%C3%A1%20Gadiego!%20Quero%20solicitar%20um%20or%C3%A7amento%20para%20um%20site." target="_blank" rel="noopener noreferrer">
+                <MessageCircle size={16} />
+                {t("cta_contact")}
                 <ArrowRight size={16} />
               </a>
             </Button>
 
             <Button asChild size="lg" variant="outline" className="w-full sm:w-auto gap-2">
-              <a href="#contato">
-                <MessageSquare size={16} />
-                {t("cta_contact")}
+              <a href="#projetos">
+                {t("cta_experience")}
+                <ArrowRight size={16} />
               </a>
             </Button>
           </motion.div>
 
-          {/* Links Sociais e Currículo */}
+          {/* Links sociais */}
           <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
@@ -131,14 +128,6 @@ export function Hero() {
               <span>{t("link_github")}</span>
             </a>
 
-            <a
-              href="/curriculum/curriculo_gjn.pdf"
-              download="curriculo_gadiego_nogueira.pdf"
-              className="inline-flex items-center gap-1.5 rounded-lg border border-border/70 px-3 py-1.5 transition hover:border-foreground/30 hover:text-foreground"
-            >
-              <FileDown size={15} className="text-primary" />
-              <span>{t("link_download_cv")}</span>
-            </a>
           </motion.div>
         </div>
       </div>

@@ -1,6 +1,6 @@
 "use client";
 
-import { Code2, Workflow, ShieldCheck, Layers } from "lucide-react";
+import { Code2, Layout, Smartphone, Globe } from "lucide-react";
 import { useTranslations } from "next-intl";
 
 export function AboutSection() {
@@ -13,17 +13,17 @@ export function AboutSection() {
       description: t("card1_desc"),
     },
     {
-      icon: Workflow,
+      icon: Layout,
       title: t("card2_title"),
       description: t("card2_desc"),
     },
     {
-      icon: ShieldCheck,
+      icon: Smartphone,
       title: t("card3_title"),
       description: t("card3_desc"),
     },
     {
-      icon: Layers,
+      icon: Globe,
       title: t("card4_title"),
       description: t("card4_desc"),
     },

@@ -3,7 +3,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { Button } from "@/components/ui/button";
-import { Menu, X, FileDown } from "lucide-react";
+import { Menu, X, MessageCircle } from "lucide-react";
 import { useState } from "react";
 import { ModeToggle } from "../mode-toggle";
 import { LanguageToggle } from "../language-toggle";
@@ -17,10 +17,8 @@ export function Header() {
 
   const links = [
     { name: t("nav_about"), href: "/#sobre" },
-    { name: t("nav_experience"), href: "/#experiencia" },
+    { name: t("nav_services"), href: "/#servicos" },
     { name: t("nav_projects"), href: "/#projetos" },
-    { name: t("nav_skills"), href: "/#competencias" },
-    { name: t("nav_education"), href: "/#formacao" },
     { name: t("nav_blog"), href: "/blog" },
     { name: t("nav_contact"), href: "/#contato" },
   ];
@@ -54,10 +52,10 @@ export function Header() {
             </a>
           ))}
 
-          <Button asChild size="sm" variant="outline" className="gap-2 text-xs font-semibold">
-            <a href="/curriculum/curriculo_gjn.pdf" download="curriculo_gadiego_nogueira.pdf">
-              <FileDown size={15} />
-              {t("download_cv")}
+          <Button asChild size="sm" className="gap-2 text-xs font-semibold">
+            <a href="https://wa.me/5534984081905?text=Ol%C3%A1%20Gadiego!%20Quero%20solicitar%20um%20or%C3%A7amento%20para%20um%20site." target="_blank" rel="noopener noreferrer">
+              <MessageCircle size={15} />
+              {t("request_quote")}
             </a>
           </Button>
 
@@ -93,9 +91,9 @@ export function Header() {
             ))}
 
             <Button asChild size="sm" variant="default" className="mt-2 w-full gap-2">
-              <a href="/curriculum/curriculo_gjn.pdf" download="curriculo_gadiego_nogueira.pdf">
-                <FileDown size={16} />
-                {t("download_cv")}
+              <a href="https://wa.me/5534984081905?text=Ol%C3%A1%20Gadiego!%20Quero%20solicitar%20um%20or%C3%A7amento%20para%20um%20site." target="_blank" rel="noopener noreferrer">
+                <MessageCircle size={16} />
+                {t("request_quote")}
               </a>
             </Button>
           </nav>

@@ -17,14 +17,14 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "Gadiego Nogueira | Currículo e Portfólio",
+  title: "Gadiego Nogueira | Desenvolvimento de Sites",
   description:
-    "Currículo e portfólio profissional de Gadiego de Jesus Nogueira. Experiência em tecnologia, sistemas, desenvolvimento front-end e mobile, compras e processos operacionais.",
+    "Desenvolvimento de sites profissionais, landing pages, portfólios, catálogos e sistemas web personalizados em Conquista – MG e atendimento remoto.",
   metadataBase: new URL("https://www.gadiegon.com"),
   openGraph: {
-    title: "Gadiego Nogueira | Currículo e Portfólio",
+    title: "Gadiego Nogueira | Desenvolvimento de Sites",
     description:
-      "Currículo e portfólio profissional de Gadiego de Jesus Nogueira. Experiência com tecnologia, sistemas, processos e operações.",
+      "Criação de sites e projetos web personalizados. Veja os projetos e solicite um orçamento.",
     url: "https://www.gadiegon.com",
     siteName: "gadiegon.com",
     images: [
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
         url: "/og-image.png",
         width: 1200,
         height: 630,
-        alt: "Gadiego Nogueira | Currículo e Portfólio",
+        alt: "Gadiego Nogueira | Desenvolvimento de Sites",
       },
     ],
     locale: "pt_BR",
@@ -40,9 +40,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Gadiego Nogueira | Currículo e Portfólio",
+    title: "Gadiego Nogueira | Desenvolvimento de Sites",
     description:
-      "Currículo e portfólio profissional de Gadiego de Jesus Nogueira. Experiência com tecnologia, sistemas, processos e operações.",
+      "Criação de sites, landing pages, portfólios e sistemas web personalizados.",
     images: ["/og-image.png"],
   },
 };
@@ -76,6 +76,7 @@ export default async function RootLayout({
             <Footer />
             <Toaster richColors position="bottom-right" />
             <Analytics />
+            {process.env.NEXT_PUBLIC_META_PIXEL ? (
             <Script
               id="meta-pixel"
               strategy="afterInteractive"
@@ -94,15 +95,46 @@ export default async function RootLayout({
               `,
               }}
             />
-
-            <noscript>
-              <img
-                height="1"
-                width="1"
-                style={{ display: "none" }}
-                src={`https://www.facebook.com/tr?id=${process.env.NEXT_PUBLIC_META_PIXEL}&ev=PageView&noscript=1`}
-              />
-            </noscript>
+            ) : null}
+            <Script
+              id="structured-data"
+              type="application/ld+json"
+              dangerouslySetInnerHTML={{
+                __html: JSON.stringify({
+                  "@context": "https://schema.org",
+                  "@graph": [
+                    {
+                      "@type": "Person",
+                      "@id": "https://www.gadiegon.com/#person",
+                      name: "Gadiego Nogueira",
+                      url: "https://www.gadiegon.com",
+                      jobTitle: "Desenvolvedor de sites",
+                      address: {
+                        "@type": "PostalAddress",
+                        addressLocality: "Conquista",
+                        addressRegion: "MG",
+                        addressCountry: "BR",
+                      },
+                      sameAs: [
+                        "https://github.com/GadiegoN",
+                        "https://linkedin.com/in/gadiegon",
+                      ],
+                    },
+                    {
+                      "@type": "ProfessionalService",
+                      "@id": "https://www.gadiegon.com/#service",
+                      name: "Gadiego Nogueira — Desenvolvimento de Sites",
+                      url: "https://www.gadiegon.com",
+                      areaServed: "Brasil",
+                      serviceType: "Desenvolvimento de sites",
+                      provider: {
+                        "@id": "https://www.gadiegon.com/#person",
+                      },
+                    },
+                  ],
+                }),
+              }}
+            />
           </IntlProvider>
         </ThemeProvider>
       </body>

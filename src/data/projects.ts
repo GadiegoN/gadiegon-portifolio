@@ -2,30 +2,6 @@ import { Project } from "@/types/project";
 
 export const projects: Project[] = [
   {
-    slug: "showup",
-    title: "ShowUp",
-    description:
-      "Aplicativo de agenda profissional com operação diária focada em atendimento, clientes, agendamentos e financeiro básico.",
-    impact:
-      "Organiza a rotina de atendimento em um app funcional, com operação offline e sincronização posterior.",
-    url: "/apk/app-release.apk",
-    image: "/projects/showup.png",
-    ctaLabel: "Baixar APK",
-    features: [
-      "Autenticação por email e senha com Supabase Auth",
-      "Cadastro e edição de clientes",
-      "Criação, edição e acompanhamento de agendamentos",
-      "Agenda baseada em horários vagos",
-      "Tela separada para agendamentos já cadastrados",
-      "Regras de disponibilidade por dia da semana",
-      "Financeiro básico por atendimento",
-      "Armazenamento local em SQLite",
-      "Sincronização com Supabase",
-      "Operação offline com reenvio quando a conexão volta",
-      "Lembretes locais por notificação",
-    ],
-  },
-  {
     slug: "snackfy",
     title: "Snackfy",
     description:
